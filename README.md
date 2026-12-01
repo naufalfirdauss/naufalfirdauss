@@ -45,6 +45,16 @@ Built and tested a real-world web application for aircraft inspection planning, 
 
 ---
 
+### Certifications
+
+| Certification | Issuer | Verify |
+| :--- | :--- | :--- |
+| **BNSP — Okupasi Pemrogram Muda** (Junior Programmer) | Badan Nasional Sertifikasi Profesi (BNSP) | — |
+| **Cybersecurity for Web Application Bootcamp** | Nusacodes · May 2026 | [Verify](https://nusacodes.com/verify/GF3105GA26SX) |
+| **Cloud Practitioner Essentials (AWS Cloud)** | Dicoding · Oct 2023 | [Verify](https://www.dicoding.com/certificates/1RXY034M9ZVM) |
+
+---
+
 ### GitHub Stats
 
 <div align="center">
