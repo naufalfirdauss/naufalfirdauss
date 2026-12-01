@@ -47,11 +47,9 @@ Built and tested a real-world web application for aircraft inspection planning, 
 
 ### Certifications
 
-| Certification | Issuer | Verify |
-| :--- | :--- | :--- |
-| **BNSP — Okupasi Pemrogram Muda** (Junior Programmer) | Badan Nasional Sertifikasi Profesi (BNSP) | — |
-| **Cybersecurity for Web Application Bootcamp** | Nusacodes · May 2026 | [Verify](https://nusacodes.com/verify/GF3105GA26SX) |
-| **Cloud Practitioner Essentials (AWS Cloud)** | Dicoding · Oct 2023 | [Verify](https://www.dicoding.com/certificates/1RXY034M9ZVM) |
+- **BNSP — Pemrogram Muda (Associate Software Developer)** · Software Development — *LSP Universitas Langlangbuana · Aug 2026*
+- [**Cybersecurity for Web Application Bootcamp**](https://nusacodes.com/verify/GF3105GA26SX) — *Nusacodes · May 2026*
+- [**Cloud Practitioner Essentials (AWS Cloud)**](https://www.dicoding.com/certificates/1RXY034M9ZVM) — *Dicoding · Oct 2023*
 
 ---
 
