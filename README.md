@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:434343&height=180&section=header&text=Naufal%20Firdaus%20Kautsar&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web%20Developer%20%C2%B7%20Application%20Security&descAlignY=55&descSize=16" width="100%" />
 
-*Building secure, elegant web applications — one commit at a time.*
-
 </div>
 
 ---
