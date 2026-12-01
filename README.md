@@ -14,12 +14,6 @@ I'm Naufal Firdaus Kautsar, an Informatics Engineering graduate from Universitas
 
 I focus on creating web applications that are not only functional and well-structured but also secure by design. My specialization includes Laravel 12, Livewire, and REST APIs with Sanctum, along with security practices such as OWASP, RBAC, and vulnerability assessment. As a quick learner and detail-oriented thinker, I thrive in an environment where quality and continuous improvement matter. My collaborative nature allows me to work smoothly with teams, and I value input from every team member. I'm currently looking for an entry-level role as a Web Developer, Backend Developer, or Security Analyst.
 
-- 🎓 &nbsp;Informatics Engineering Graduate — Universitas Langlangbuana, Bandung
-- 📍 &nbsp;Bandung, Indonesia
-- 💻 &nbsp;Backend Development — PHP, Laravel 12, Livewire & REST APIs (Sanctum)
-- 🔐 &nbsp;Web Application Security — OWASP, RBAC & vulnerability assessment
-- 💼 &nbsp;Open to entry-level roles: Web Developer · Backend Developer · Security Analyst
-
 ---
 
 ### Tech Stack
