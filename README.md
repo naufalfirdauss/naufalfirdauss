@@ -80,6 +80,7 @@ Open to entry-level opportunities in **Web Development**, **Backend Development*
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Website-111111?style=flat-square&logo=vercel&logoColor=white)](https://portofolio-naufal-firdaus-kautsar.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Naufal_Firdaus_Kautsar-111111?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naufalfirdauskautsar)
 [![Email](https://img.shields.io/badge/Email-naufalfirdaus059%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:naufalfirdaus059@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-naufalfirdauss-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/naufalfirdauss)
