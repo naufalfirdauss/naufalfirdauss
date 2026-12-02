@@ -28,20 +28,11 @@ I focus on creating web applications that are not only functional and well-struc
 
 ---
 
-### Featured Work
+### 🚀 Featured Projects
 
-**Aircraft Inspection Planning System** — *PT Dirgantara Indonesia (Internship)*
-
-Built and tested a real-world web application for aircraft inspection planning, with a focus on well-structured backend logic, solid database design, and secure-by-design practices.
-
-<div align="center">
-
-![Laravel](https://img.shields.io/badge/Laravel_12-111111?style=flat-square&logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-111111?style=flat-square&logo=livewire&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white)
-
-</div>
+- [pengelolaan-bank-sampah](https://github.com/naufalfirdauss/pengelolaan-bank-sampah) — Web-based waste bank management application for Desa Ciheulang: role-based access, waste deposits & sales, customer balance transactions, statistics dashboard, and ARIMA forecasting (Laravel 11, MySQL, Tailwind CSS, Alpine.js).
+- [portofolio-naufal-firdaus-kautsar](https://github.com/naufalfirdauss/portofolio-naufal-firdaus-kautsar) — My portfolio website with project case studies, certifications, and a downloadable CV. [Live demo](https://portofolio-naufal-firdaus-kautsar.vercel.app)
+- MEDALI — Aircraft inspection planning system built and tested during my internship at PT Dirgantara Indonesia (Laravel 12, Livewire, MySQL, Sanctum). [Case study](https://portofolio-naufal-firdaus-kautsar.vercel.app/#medali)
 
 ---
 
